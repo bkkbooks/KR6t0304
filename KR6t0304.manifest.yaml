@@ -1,0 +1,99 @@
+canonical_identifier: bkk:krp/KR6t0304/v1
+canonical_location: https://kanripo.org/bkk/KR6t0304/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0304_001.yaml, hash: 'sha256:50a9f57064d5bb2e8a0fbb59711b18aa72f406bc06916961a171052b114fc080'}
+  - {seq: 2, filename: KR6t0304_002.yaml, hash: 'sha256:91151cb4c24346aad199dcdab112ab8b49e245f1d19590bc9e35cbda6110df58'}
+  - {seq: 3, filename: KR6t0304_003.yaml, hash: 'sha256:6da63b5b01229a5ee09d5e7eccfd58e3488227086efe3514ff29dad5288abf0f'}
+  - {seq: 4, filename: KR6t0304_004.yaml, hash: 'sha256:fe5c599c8fd2b11f779262401fedd00f908ea8518ea348408e8f752054632cf2'}
+  - {seq: 5, filename: KR6t0304_005.yaml, hash: 'sha256:1a152c0ccf52b68140a8add6f604e2238c3395d8d8389baf0ea547efcdc700fc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0304_001.markers.yaml, hash: 'sha256:afbf9b83330ddd6d40745427238d4da1139a4da85a0e728c8c395e65b33e443e'}
+  - {seq: 2, role: markers, filename: assets/KR6t0304_002.markers.yaml, hash: 'sha256:c34c7a98af2d72ed6375fcdcc36671ea5f6d120352039207f336a11ed5b35723'}
+  - {seq: 3, role: markers, filename: assets/KR6t0304_003.markers.yaml, hash: 'sha256:ef81d10315ef7939a870fd6fa4360af408d573840846f3d01dbb4bef5be9f147'}
+  - {seq: 4, role: markers, filename: assets/KR6t0304_004.markers.yaml, hash: 'sha256:3330da2ed22740a24c0b31beec8cf39a9b7fb9aa1debcaa7d967a8499e72fe1f'}
+  - {seq: 5, role: markers, filename: assets/KR6t0304_005.markers.yaml, hash: 'sha256:aa8ec4829ee0b9adca6792feba5c7b257ef0bb63c9543a6de9838cbcb78bc5d6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 470
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 16238
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11677
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13460
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12149
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6t0304_T_005-0605a02.h.5
+    span:
+    - body
+    - 0
+    - 12149
+  label: 卍山和尚東林後録卷下
+  type: section
+  level: 2
+metadata:
+  title: 東林語録
+  identifiers:
+    krp: KR6t0304
+    canon: T
+    vol: '82'
+    'no': '2598'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0304.xml
+  edition:
+    short: bkk
+hash: sha256:95422b6d22fc84b87a7121bee521b78d82da2fa98be31ebb7df3276a09c2e6a6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
